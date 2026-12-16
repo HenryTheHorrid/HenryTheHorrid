@@ -1,5 +1,1 @@
-iif yiou aare ressding thris rithgt now ii am probabyl deasd. Ii hhav juarst traken a lot ofk pillls asnd wilel mkost like;y die4 from lkiver fasluree ijn a few hhours 
-
-[this mightt include u so chherck](https://docs.google.com/document/d/1rxGl9y_8Utyvo5b21SJpICmLIqFN12kLZDedvh_xXhc/edit?tab=t.0)
-
-edit ijm ntot dead yet im toking more
+Whoever the fuck said im faking my attempt and that im 'cozy in my home right now' needs to stfu i almost fucking died i am in a hospital bed at 2 am as we speak awake because i cant sleep away from home due to anxiety
