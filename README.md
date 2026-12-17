@@ -1,1 +1,1 @@
-Whoever the fuck said im faking my attempt and that im 'cozy in my home right now' needs to stfu i almost fucking died i am in a hospital bed at 2 am as we speak awake because i cant sleep away from home due to anxiety
+making a new readme cus i have nothing to do ;-;
