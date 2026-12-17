@@ -5,4 +5,4 @@
 <div align="center">
 <img width="500" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/d380e116-22fa-444d-8e8e-6734fc7acece" />
 </div>
-<img width="600" alt="Untitled Design (7)" src="https://github.com/user-attachments/assets/814dceee-44c1-44f5-a558-a2ef2a15bd76" hspace="115" />
+<img width="600" alt="Untitled Design (7)" src="https://github.com/user-attachments/assets/814dceee-44c1-44f5-a558-a2ef2a15bd76" hspace="120" />
