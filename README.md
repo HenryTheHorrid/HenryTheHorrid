@@ -13,4 +13,28 @@
   ${\textsf{\color{#f7a8ee}Henry, Timmy or Nixion}}$ 
 
  </div>
+
+  <div align="center">
+
+  ${\textsf{\color{#ba88e1}Minor, mentally 10}}$ 
+
+ </div>
+
+  <div align="center">
+
+  ${\textsf{\color{#8169d7}ADHD, Autism, severe paranoia, auditory hallucinations}}$ 
+
+ </div>
+
+  <div align="center">
+
+  ${\textsf{\color{#663ce0}No DNI, I block freely}}$ 
+
+ </div>
+
+  <div align="center">
+
+  ${\textsf{\color{#3014dc}BYI}}$ 
+
+ </div>
 wip adding fonts later
