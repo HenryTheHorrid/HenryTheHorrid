@@ -42,8 +42,8 @@ ${\textsf{\color{#8169d7}I have ADHD, suspected Autism, severe paranoia and audi
 ${\textsf{\color{#ba88e1}Age regressor, pet regressor, yumeshipper, fictionkin, spiritualist and shifter}}$ 
 
 ${\textsf{\color{#f7a8ee}I am a proshipper on certain terms. I will not judge someone for coping with their trauma, healing can take forever }}$ 
-${\textsf{\color{#f7a8ee}and it is extremely hard. It may not be a healthy coping mechahism for someone to darkship, but I'll try explain how it works in a simple way. Remember the Bluey episode where Bluey tries to save a dying bird but she fails to do so? After she failed to help the bird survive, she feels sad. To help cope with her sadness, she plays out what happened using her stuffed toys, and it makes her feel better. This is exactly how darkshipping and comshipping works for people coping with trauma. }}$
-${\textsf{\color{#f7a8ee} }}$ 
+${\textsf{\color{#f7a8ee}and it is extremely hard. It may not be a healthy coping mechahism for someone to darkship, but I'll try explain how it}}$
+${\textsf{\color{#f7a8ee} works in a simple way. Remember the Bluey episode where Bluey tries to save a dying bird but she fails to do so? After she failed to help the bird survive, she feels sad. To help cope with her sadness, she plays out what happened using her stuffed toys, and it makes her feel better. This is exactly how darkshipping and comshipping works for people coping with trauma.  }}$ 
 ${\textsf{\color{#f7a8ee} }}$ 
 </details>
 </div>
