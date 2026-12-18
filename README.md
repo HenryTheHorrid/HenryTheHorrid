@@ -22,19 +22,13 @@
 
   <div align="center">
 
-  ${\textsf{\color{#8169d7}ADHD, Autism, severe paranoia, auditory hallucinations}}$ 
+  ${\textsf{\color{#8169d7}No DNI, I block freely}}$ 
 
  </div>
 
   <div align="center">
 
-  ${\textsf{\color{#663ce0}No DNI, I block freely}}$ 
-
- </div>
-
-  <div align="center">
-
-  ${\textsf{\color{#3014dc}BYI}}$ 
+  ${\textsf{\color{#663ce0}BYI}}$ 
 
  </div>
 wip adding fonts later
