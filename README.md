@@ -35,7 +35,7 @@
 
 <details>
  
-<summary> ${\textsf{\color{#663ce0}BYI}}$ </summary>
+<summary> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/10089949-baff-46bc-b7ee-f5ff558ab9ee" /> ${\textsf{\color{#663ce0}BYI}}$ </summary>
 
 ${\textsf{\color{#8169d7}I have ADHD, suspected Autism, severe paranoia and auditory hallucinations}}$ 
 
