@@ -50,7 +50,8 @@ ${\textsf{\color{#f7a8ee} works in a simple way. Remember the Bluey episode wher
 ${\textsf{\color{#f7a8ee}After she failed to help the bird survive, she feels sad. To help cope with her sadness, she plays out what happened  }}$ 
 ${\textsf{\color{#f7a8ee}using her stuffed toys, and it makes her feel better. This is exactly }}$ ${\textsf{\color{#f7a8ee}how darkshipping and comshipping works for people coping with trauma. }}$ 
 
-${\textsf{\color{#f7a8ee} I am questioning being plural, I have been for a while and currently I am 99% sure I am. }}$ 
+${\textsf{\color{#f7a8ee} I am questioning being plural, I have been for a while and currently I am }}$ 
+99% sure I am. 
 </details>
 </div>
 
