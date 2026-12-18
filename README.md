@@ -38,7 +38,7 @@
 <summary> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/10089949-baff-46bc-b7ee-f5ff558ab9ee" /> ${\textsf{\color{#663ce0}BYI}}$ </summary>
 <br>
 
-${\textsf{\color{#663ce0}I am often AFK. I am either at the pool disassociating, playing Dandys World or sleeping. I highly recommend contacting me through Discord, Atabook or whispers. }}$
+${\textsf{\color{#663ce0}I am often AFK. I am either at the pool disassociating, playing Dandys World or sleeping. }}$
 
 ${\textsf{\color{#8169d7}I have ADHD, suspected Autism, severe paranoia and auditory hallucinations}}$ 
 
