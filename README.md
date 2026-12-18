@@ -53,6 +53,14 @@ ${\textsf{\color{#f7a8ee}using her stuffed toys, and it makes her feel better. T
 </div>
 
 <div align="center">
+
+<details>
+ 
+<summary><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/276cb57f-8b0d-47d2-a3c7-a6b4d82a9599" />${\textsf{\color{#663ce0}Spiritual fictionkin list}}$ </summary>
+wip
+</details>
+</div>
+<div align="center">
 <img width="500" alt="Untitled design" src="https://github.com/user-attachments/assets/d8352a42-3a77-4d30-8f6c-178dd96a1a46" />
 </div>
 
