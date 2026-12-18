@@ -48,4 +48,8 @@ ${\textsf{\color{#f7a8ee}After she failed to help the bird survive, she feels sa
 ${\textsf{\color{#f7a8ee}using her stuffed toys, and it makes her feel better. This is exactly }}$ ${\textsf{\color{#f7a8ee}how darkshipping and comshipping works for people coping with trauma. }}$ 
 </details>
 </div>
-wip adding fonts later
+
+<div align="center">
+<img width="500" alt="Untitled design" src="https://github.com/user-attachments/assets/d8352a42-3a77-4d30-8f6c-178dd96a1a46" />
+</div>
+
