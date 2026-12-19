@@ -58,7 +58,7 @@ ${\textsf{\color{#f7a8ee}of actually acting on those thoughts. }}$
 
 <details>
  
-<summary><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/1c61b59a-1603-4de9-9974-251b79cfc107" />${\textsf{\color{#663ce0}Spiritual fictionkin list}}$ </summary>
+<summary><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/1c61b59a-1603-4de9-9974-251b79cfc107" />${\textsf{\color{#663ce0}Other info}}$ </summary>
 wip
 </details>
 </div>
