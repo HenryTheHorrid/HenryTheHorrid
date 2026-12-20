@@ -42,7 +42,7 @@ ${\textsf{\color{#663ce0}I am often AFK. I am either at the pool disassociating,
 
 ${\textsf{\color{#8169d7}I have ADHD, suspected Autism, severe paranoia and auditory hallucinations}}$ 
 
-${\textsf{\color{#8169d7} I AM Henry IRL. I am not delusional. I was him in a past life}}$ ${\textsf{\color{#8169d7} and I still am him and nothing can change that.}}$ ${\textsf{\color{#8169d7} Be paitent with me as mentally I am usually around 10 years old as I kinshift alot. }}$ ${\textsf{\color{#8169d7} Do not try to tell me im wrong and insane, because I am not.}}$ ${\textsf{\color{#8169d7} doubles DNI, even though I don't believe there are any on here.}}$ ${\textsf{\color{#8169d7} sourcemates interact yesyes!!!!!}}$
+${\textsf{\color{#8169d7} I AM Henry IRL. I am not delusional, I was him in a past life}}$ ${\textsf{\color{#8169d7} and I still am him and nothing can change that.}}$ ${\textsf{\color{#8169d7} Be paitent with me as mentally I am usually around 10 years old as I kinshift alot. }}$ ${\textsf{\color{#8169d7} Do not try to tell me im wrong and insane, because I am not.}}$ ${\textsf{\color{#8169d7} doubles DNI, even though I don't believe there are any on here.}}$ ${\textsf{\color{#8169d7} sourcemates interact yesyes!!!!!}}$
 
 ${\textsf{\color{#ba88e1}Age regressor, pet regressor, yumeshipper, fictionkin, spiritualist and shifter}}$ 
 
@@ -51,7 +51,7 @@ ${\textsf{\color{#f7a8ee}and it is extremely hard. It may not be a healthy copin
 ${\textsf{\color{#f7a8ee} works in a simple way. Remember the Bluey episode where Bluey tries to save a dying bird but she fails to do so? }}$ 
 ${\textsf{\color{#f7a8ee}After she failed to help the bird survive, she feels sad. To help cope with her sadness, she plays out what happened  }}$ 
 ${\textsf{\color{#f7a8ee}using her stuffed toys, and it makes her feel better. This is exactly }}$ ${\textsf{\color{#f7a8ee}how darkshipping and comshipping works for people coping with trauma. }}$ ${\textsf{\color{#f7a8ee}Also, I think its far better to put bad thoughts into fiction instead}}$ 
-${\textsf{\color{#f7a8ee}of actually acting on those thoughts. }}$ 
+${\textsf{\color{#f7a8ee}of actually acting on those thoughts. Just to be clear, I am not a darkshipper myself.}}$ 
 
 </details>
 </div>
