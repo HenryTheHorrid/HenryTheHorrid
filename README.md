@@ -49,9 +49,8 @@ ${\textsf{\color{#ba88e1}Age regressor, pet regressor, yumeshipper, fictionkin, 
 ${\textsf{\color{#f7a8ee}I am a proshipper on certain terms. I will not judge someone for coping with their trauma, healing can take forever }}$ 
 ${\textsf{\color{#f7a8ee}and it is extremely hard. It may not be a healthy coping mechahism for someone to darkship, but I'll try explain how it}}$
 ${\textsf{\color{#f7a8ee} works in a simple way. Remember the Bluey episode where Bluey tries to save a dying bird but she fails to do so? }}$ 
-${\textsf{\color{#f7a8ee}After she failed to help the bird survive, she feels sad. To help cope with her sadness, she plays out what happened  }}$ 
-${\textsf{\color{#f7a8ee}using her stuffed toys, and it makes her feel better. This is exactly }}$ ${\textsf{\color{#f7a8ee}how darkshipping and comshipping works for people coping with trauma. }}$ ${\textsf{\color{#f7a8ee}Also, I think its far better to put bad thoughts into fiction instead}}$ 
-${\textsf{\color{#f7a8ee}of actually acting on those thoughts. Just to be clear, I am not a darkshipper myself.}}$ 
+${\textsf{\color{#f7a8ee}After she failed to help the bird survive, she feels sad. To help cope with her sadness, she plays out what happened  }}$ ${\textsf{\color{#f7a8ee}using her stuffed toys, and it makes her feel better. This is exactly how darkshipping and comshipping works for people coping with trauma.  }}$ ${\textsf{\color{#f7a8ee}Also, I think its far better to put bad thoughts into fiction instead of actually acting on those thoughts.}}$ 
+
 
 </details>
 </div>
