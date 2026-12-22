@@ -15,7 +15,7 @@
 
  <div align="center">
 
-  ${\textsf{\color{#f7a8ee}Henry, Timmy or Nixion. Dew/dews, vamp/vamps or he/him}}$ 
+  ${\textsf{\color{#f7a8ee}Henry, Timmy or Nixion. }}$ 
 
  </div>
 
@@ -51,7 +51,7 @@ ${\textsf{\color{#f7a8ee}and it is extremely hard. It may not be a healthy copin
 ${\textsf{\color{#f7a8ee} works in a simple way. Remember the Bluey episode where Bluey tries to save a dying bird but she fails to do so? }}$ 
 ${\textsf{\color{#f7a8ee}After she failed to help the bird survive, she feels sad. To help cope with her sadness, she plays out what happened  }}$ ${\textsf{\color{#f7a8ee}using her stuffed toys, and it makes her feel better. This is exactly how darkshipping and comshipping works for people coping with trauma.  }}$ ${\textsf{\color{#f7a8ee}Also, I think its far better to put bad thoughts into fiction instead of actually acting on those thoughts.}}$ 
 
-${\textsf{\color{#f7a8ee}I am a com/darkshipper trying to heal from trauma :3 }}$ 
+${\textsf{\color{#f7a8ee}I am a com/darkshipper trying to heal from trauma. Don't harass me, DNI goes both ways. }}$ 
 
 </details>
 </div>
