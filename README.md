@@ -46,12 +46,9 @@ ${\textsf{\color{#8169d7} I AM Henry IRL. I am not delusional, I was him in a pa
 
 ${\textsf{\color{#ba88e1}Age regressor, pet regressor, yumeshipper, fictionkin, spiritualist and shifter}}$ 
 
-${\textsf{\color{#f7a8ee}I am a proshipper. I will not judge someone for coping with their trauma, healing can take forever }}$ 
-${\textsf{\color{#f7a8ee}and it is extremely hard. It may not be a healthy coping mechahism for someone to darkship, but I'll try explain how it}}$
-${\textsf{\color{#f7a8ee} works in a simple way. Remember the Bluey episode where Bluey tries to save a dying bird but she fails to do so? }}$ 
-${\textsf{\color{#f7a8ee}After she failed to help the bird survive, she feels sad. To help cope with her sadness, she plays out what happened  }}$ ${\textsf{\color{#f7a8ee}using her stuffed toys, and it makes her feel better. This is exactly how darkshipping and comshipping works for people coping with trauma.  }}$ ${\textsf{\color{#f7a8ee}Also, I think its far better to put bad thoughts into fiction instead of actually acting on those thoughts.}}$ 
+${\textsf{\color{#ba88e1} Topics related to Peter (aka Henrys brother) can be really triggering for me. Please be careful when bringing him up because I get upset easily. Try and refrain from bringing him up at all if possible, really only make a conversation about him if I start it, but still, please be mindful. }}$ 
 
-${\textsf{\color{#f7a8ee}I am a com/darkshipper trying to heal from trauma. Don't harass me, DNI goes both ways. }}$ 
+${\textsf{\color{#f7a8ee}I am a pro/com/darkshipper trying to heal from trauma. Don't harass me, DNI goes both ways. }}$ 
 
 </details>
 </div>
