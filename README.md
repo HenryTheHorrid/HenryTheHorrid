@@ -1,9 +1,10 @@
 <div align="center">
 <a href="https://hits.sh/github.com/TimothyMcNaughton/hits/"><img alt="Hits" src="https://hits.sh/github.com/TimothyMcNaughton/hits.svg?label=%CB%96%20%DD%81%E2%99%AC%E2%8B%86.%CB%9A%F0%9D%84%9E&extraCount=67&color=3618dc&labelColor=7d4de2"/></a>
 </div>
+<br>
 
 <div align="center">
-${\textsf{\color{#f7a8ee}best viewed on pc, text might cut off + image might be off center on other devices. }}$
+<sub> {\textsf{\color{#f7a8ee} best viewed on pc, text might cut off + image might be off center on other devices. }}$ </sub>
 </div>
 <br><br>
 <div align="center">
