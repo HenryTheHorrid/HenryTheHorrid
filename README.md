@@ -3,9 +3,15 @@
 </div>
 <br>
 
-<div align="center">
-<sub> {\textsf{\color{#f7a8ee} best viewed on pc, text might cut off + image might be off center on other devices. }}$ </sub>
+<div align="center"> 
+<sub>
+ 
+ {\textsf{\color{#f7a8ee} best viewed on pc, text might cut off + image might be off center on other devices. }}$
+ 
+</sub>
+
 </div>
+
 <br><br>
 <div align="center">
 <img width="500" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/d380e116-22fa-444d-8e8e-6734fc7acece" />
