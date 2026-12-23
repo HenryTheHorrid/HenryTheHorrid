@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
- <sub> ${\textsf{\color{#f7a8ee}best viewed on pc, text might cut off + image might be off center on other devices. }}$ </sub>
+${\textsf{\color{#f7a8ee}best viewed on pc, text might cut off + image might be off center on other devices. }}$
 </div>
 <br><br>
 <div align="center">
