@@ -46,7 +46,7 @@ ${\textsf{\color{#8169d7} I AM Henry IRL. I am not delusional, I was him in a pa
 
 ${\textsf{\color{#ba88e1}Age regressor, pet regressor, yumeshipper, fictionkin, spiritualist and shifter}}$ 
 
-${\textsf{\color{#ba88e1} Topics related to Peter (aka Henrys brother) can be really triggering for me. }}$ ${\textsf{\color{#ba88e1} Please be careful when bringing him up because I get upset easily. Try and refrain from bringing him up at all if possible, }}$ ${\textsf{\color{#ba88e1} really only make a conversation about him if I start it, but still, please be mindful. }}$
+${\textsf{\color{#ba88e1} Topics related to Peter (aka Henrys brother) can be really triggering for me. }}$ ${\textsf{\color{#ba88e1} Please be careful when bringing him up because I get upset easily. Try and refrain from bringing him up at all if possible, }}$ ${\textsf{\color{#ba88e1} really only make a conversation about him if I start it. }}$
 
 ${\textsf{\color{#f7a8ee}I am a pro/com/darkshipper trying to heal from trauma. Don't harass me, DNI goes both ways. }}$ 
 
