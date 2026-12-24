@@ -25,7 +25,7 @@
 
  <div align="center">
 
-  ${\textsf{\color{#f7a8ee}Henry, Timmy or Nixion. }}$ 
+  ${\textsf{\color{#f7a8ee}Henry only unless friends }}$ 
 
  </div>
 
