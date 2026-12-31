@@ -3,6 +3,19 @@
 </div>
 <br><br>
 
+<div align="center">
+<details>
+<summary>For EVAN</summary>
+
+This is the ABSOLUTE LAST time I will give any of my attention to you. Don't bother writing something on your readme because I wont be caring to check. If you have something to say then you can contact me on Discord instead of being a pussy saying shit in your Github status. 
+
+You are making fun of me for going back to unhealthy coping mechanisms, thats like making fun of someone for self harming for the first time in a while btw. I dont know what the fuck is wrong with you but you're still watching my github meanwhile I've only just now cared to look because someone told me about the bullshit in your readme??? I left this shit behind ages ago and you're still milking it for every last drop because you have no life and live off of internet drama. Get off your device and take a look outside. I dont make up shit about you I made jokes about you because I was pissed at you, mind you that happened WEEKS ago. I never said anything about you that was untrue and deceptive because unlike you I actually find no reason to make up shit about you because I don't care if people like you or not. 
+
+I have never purposely broken your DNI. The apology was on me, I should've checked your DNI before coming to your atabook. The next incidents were on YOU. You made a tab clearly named for TIMMY, wrote stuff for ME and then said 'if anyone, or Timmy himself has questions or something to say come contact me on my atabook' (paraphrased). All of this together was a clear invitation for me to come say something, so no, you cannot say I broke your boundaries when the boundaries were never in place. 
+
+Reminder, I wont be having anything to do about this from now on, and if your drama addicted little brain really needs too, YOU (YES, YOU EVAN. DONT WORRY I WONT SAY YOURE A BOUNDARY BREAKER!) can contact me on DISCORD. Any ata messages will be completely ignored because this back and forth chat through fucking ata and github status is ridiculous. </details>
+</div>
+
 <div align="center"> 
   <sub>
 
