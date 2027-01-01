@@ -13,7 +13,16 @@ You are making fun of me for going back to unhealthy coping mechanisms, thats li
 
 I have never purposely broken your DNI. The apology was on me, I should've checked your DNI before coming to your atabook. The next incidents were on YOU. You made a tab clearly named for TIMMY, wrote stuff for ME and then said 'if anyone, or Timmy himself has questions or something to say come contact me on my atabook' (paraphrased). All of this together was a clear invitation for me to come say something, so no, you cannot say I broke your boundaries when the boundaries were never in place. 
 
-Reminder, I wont be having anything to do about this from now on, and if your drama addicted little brain really needs too, YOU (YES, YOU EVAN. DONT WORRY I WONT SAY YOURE A BOUNDARY BREAKER!) can contact me on DISCORD. Any ata messages will be completely ignored because this back and forth chat through fucking ata and github status is ridiculous. </details>
+Reminder, I wont be having anything to do about this from now on, and if your drama addicted little brain really needs too, YOU (YES, YOU EVAN. DONT WORRY I WONT SAY YOURE A BOUNDARY BREAKER!) can contact me on DISCORD. Any ata messages will be completely ignored because this back and forth chat through fucking ata and github status is ridiculous.
+
+anon
+December 31, 2026 at 5:32:05 PM
+evan wrote some bullshit in his readme btw even when u said not 2 + going against boundaries just to call you what theyre comfortable with????????????????????????????????????????????????????????????????????????????????????????? evan pack it up buddy
+
+
+just wannt to remind you evan that i am NOOTTTTT checking your shit!! So I second this message, PACK IT UPPPP
+
+</details>
 </div>
 
 <div align="center"> 
